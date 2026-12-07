@@ -6,11 +6,15 @@ export default function PageHero({
   title,
   subtitle,
   image,
+  aside,
 }: {
   eyebrow: string;
   title: ReactNode;
   subtitle: string;
-  image: string | StaticImageData;
+  /** Photo shown on the right. Ignored when `aside` is given. */
+  image?: string | StaticImageData;
+  /** Custom right-hand panel (used by pages that have no photo). */
+  aside?: ReactNode;
 }) {
   return (
     <section className="relative overflow-hidden border-b border-slate-200 bg-gradient-to-b from-brand-50/60 to-white">
@@ -26,15 +30,19 @@ export default function PageHero({
         </div>
         <div className="relative">
           <div className="absolute -inset-4 -z-10 rounded-[2rem] bg-brand-100/60 blur-2xl" />
-          <div className="media-frame">
-            <Image
-              src={image}
-              alt=""
-              width={900}
-              height={700}
-              className="img-fade h-[360px] w-full object-cover sm:h-[420px]"
-            />
-          </div>
+          {aside ? (
+            aside
+          ) : image ? (
+            <div className="media-frame">
+              <Image
+                src={image}
+                alt=""
+                width={900}
+                height={700}
+                className="img-fade h-[360px] w-full object-cover sm:h-[420px]"
+              />
+            </div>
+          ) : null}
         </div>
       </div>
     </section>

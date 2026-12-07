@@ -7,7 +7,7 @@ import contactHeroImg from "@/app/assets/medical-invoice-document-form-patient-c
 export const metadata = {
   title: "Contact Us — Acuentra",
   description:
-    "Talk to an Acuentra specialist about medical billing, RCM, or virtual healthcare staffing.",
+    "Talk to an Acuentra specialist about medical billing and RCM, business consulting, or finance, HR and back-office outsourcing.",
 };
 
 export default function ContactPage() {
@@ -17,11 +17,11 @@ export default function ContactPage() {
         eyebrow="Contact"
         title={
           <>
-            Let&apos;s build a healthier{" "}
-            <span className="text-brand-600">revenue cycle.</span>
+            Let&apos;s simplify{" "}
+            <span className="text-brand-600">your operations.</span>
           </>
         }
-        subtitle="Tell us a little about your practice. A real human from our team will respond within one business day — usually faster."
+        subtitle="Tell us a little about your practice or business. A real human from our team will respond within one business day — usually faster."
         image={contactHeroImg}
       />
 
@@ -81,8 +81,9 @@ export default function ContactPage() {
                     Looking for a free assessment?
                   </h3>
                   <p className="mt-1 text-sm text-ink-500">
-                    Send a sample AR or claims report along with your message —
-                    we&apos;ll send back a tailored analysis within five business days.
+                    Healthcare practices can send a sample AR or claims report;
+                    businesses can describe the process they&apos;d like to fix.
+                    We&apos;ll send back a tailored analysis within five business days.
                   </p>
                 </div>
               </div>

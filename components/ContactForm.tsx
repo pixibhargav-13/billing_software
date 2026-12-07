@@ -2,13 +2,7 @@
 
 import { useState } from "react";
 import { CheckCircle2, Send } from "lucide-react";
-
-const services = [
-  "Medical Biller",
-  "Revenue Cycle Management",
-  "Virtual Healthcare Staffing",
-  "Not sure yet",
-];
+import { CONTACT_SERVICE_OPTIONS as services } from "@/lib/services";
 
 export default function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
@@ -78,7 +72,7 @@ export default function ContactForm() {
 
       <div>
         <label htmlFor="message" className="text-sm font-semibold text-ink-700">
-          Tell us about your practice *
+          Tell us about your practice or business *
         </label>
         <textarea
           id="message"
@@ -86,7 +80,7 @@ export default function ContactForm() {
           required
           rows={5}
           className="mt-2 w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-ink-900 outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
-          placeholder="Specialty, monthly claim volume, current pain points…"
+          placeholder="Industry or specialty, team size, the processes you'd like help with, current tools…"
         />
       </div>
 

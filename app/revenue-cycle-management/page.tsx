@@ -119,17 +119,21 @@ export default function RCMPage() {
 
       <Section>
         <div className="mb-10 max-w-2xl">
-          <span className="eyebrow">Outcomes you can expect</span>
+          <span className="eyebrow">Targets we work toward</span>
           <h2 className="h-section mt-4">
-            Numbers that move when Acuentra runs your cycle.
+            The numbers we hold ourselves to.
           </h2>
+          <p className="mt-4 text-ink-500">
+            Targets are confirmed for your practice after we baseline your
+            current performance, and tracked in every monthly review.
+          </p>
         </div>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            { n: "+25–30%", l: "Collections within 90 days" },
+            { n: "+25–30%", l: "Collections lift target (90 days)" },
             { n: "<5%", l: "Denial rate target" },
-            { n: "<25", l: "Days in AR (typical)" },
-            { n: "98%+", l: "Clean claim rate" },
+            { n: "<25", l: "Days in AR target" },
+            { n: "98%+", l: "Clean claim rate target" },
           ].map(({ n, l }) => (
             <div key={l} className="card text-center">
               <div className="font-display text-3xl font-extrabold text-brand-700">

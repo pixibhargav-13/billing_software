@@ -20,7 +20,7 @@ import aboutSpecialistsImg from "@/app/assets/photo-1721453280350-605005546346.a
 export const metadata = {
   title: "About Us — Acuentra",
   description:
-    "Acuentra is a remote-first healthcare operations partner — medical billing, RCM, and virtual staffing for modern practices.",
+    "Acuentra is a remote-first business operations partner — healthcare billing and RCM, plus consulting, finance, HR and back-office support for growing businesses.",
 };
 
 export default function AboutPage() {
@@ -30,11 +30,11 @@ export default function AboutPage() {
         eyebrow="About Acuentra"
         title={
           <>
-            People-first healthcare operations,{" "}
+            People-first business operations,{" "}
             <span className="text-brand-600">delivered remotely.</span>
           </>
         }
-        subtitle="We started Acuentra to give independent practices the same operational backbone that large health systems take for granted — accurate billing, clean revenue cycles, and reliable staffing — without the bloat of legacy vendors."
+        subtitle="We started Acuentra to give independent practices and growing businesses the operational backbone that large organisations take for granted — clean revenue cycles, accurate books, organised HR and reliable admin — without building every function in-house."
         image={aboutHeroImg}
       />
 
@@ -43,21 +43,24 @@ export default function AboutPage() {
           <div>
             <span className="eyebrow">Our story</span>
             <h2 className="h-section mt-4">
-              Born at the intersection of healthcare and technology.
+              Great businesses deserve great operations.
             </h2>
             <p className="mt-5 text-ink-500">
-              Acuentra was founded by operators who watched too many great
-              practices lose revenue to claims that never should have been
-              denied, prior authorizations that never got followed up, and AR
-              that aged into oblivion. We knew the problem wasn&apos;t the
-              providers — it was the operational layer underneath them.
+              Acuentra was founded by operators who watched too many good
+              practices and growing businesses lose time and money to the same
+              problem: denied claims nobody followed up, invoices nobody
+              chased, records nobody kept current. The problem was never the
+              people doing the core work — it was the operational layer
+              underneath them.
             </p>
             <p className="mt-4 text-ink-500">
-              Today we&apos;re a remote-first team of certified medical
-              coders, billers, RCM analysts, and virtual healthcare assistants
-              partnering with practices across the United States. Every
-              engagement is built on three principles: accuracy, transparency,
-              and accountability.
+              Today we&apos;re a remote-first team supporting healthcare
+              practices with billing, revenue cycle management and virtual
+              staff — and small and medium-sized businesses with consulting,
+              finance, HR and back-office operations. We can diagnose a
+              process, redesign it, and then run it for you. Every engagement
+              is built on three principles: accuracy, transparency, and
+              accountability.
             </p>
           </div>
           <div className="relative">
@@ -83,8 +86,8 @@ export default function AboutPage() {
               Our mission
             </h3>
             <p className="mt-2 text-sm leading-6 text-ink-500">
-              To make every dollar a practice earns flow back to the practice —
-              quickly, accurately, and compliantly.
+              To help practices and growing businesses simplify, streamline and
+              scale their operations — accurately, securely, and compliantly.
             </p>
           </div>
           <div className="card">
@@ -95,8 +98,8 @@ export default function AboutPage() {
               Our vision
             </h3>
             <p className="mt-2 text-sm leading-6 text-ink-500">
-              A future where independent practices thrive — backed by world-class
-              operations they never have to build alone.
+              To be the trusted outsourced operations partner for independent
+              practices and SMEs — not just a supplier of individual tasks.
             </p>
           </div>
           <div className="card">
@@ -123,10 +126,10 @@ export default function AboutPage() {
           items={[
             { icon: Globe, title: "Remote-first", body: "Top talent isn't bound by geography. We bring the best people to your team, wherever they are." },
             { icon: Users, title: "Operate as one team", body: "We embed into your workflows, your tools, and your culture — invisible but indispensable." },
-            { icon: Award, title: "Pursue accuracy", body: "Clean claims, clean codes, clean reports. Quality is everyone's job, every day." },
-            { icon: ShieldCheck, title: "Compliance-first", body: "HIPAA, payer rules, and CMS guidelines are non-negotiable — by design, not by exception." },
-            { icon: HandHeart, title: "Patient-respect", body: "Behind every claim is a patient. We handle records and conversations with care and dignity." },
-            { icon: Sparkles, title: "Continuously improve", body: "Every denial is a lesson. Every report drives the next improvement cycle." },
+            { icon: Award, title: "Pursue accuracy", body: "Clean claims, clean books, clean reports. Quality is everyone's job, every day." },
+            { icon: ShieldCheck, title: "Compliance-first", body: "HIPAA, data-protection law, payer rules and your policies are non-negotiable — by design, not by exception." },
+            { icon: HandHeart, title: "Respect people's data", body: "Behind every claim is a patient and behind every record is a person. We handle both with care and discretion." },
+            { icon: Sparkles, title: "Continuously improve", body: "Every exception is a lesson. Every report drives the next improvement cycle." },
           ]}
         />
       </Section>
@@ -146,13 +149,16 @@ export default function AboutPage() {
           <div>
             <span className="eyebrow">Our people</span>
             <h2 className="h-section mt-4">
-              Specialists. Healthcare obsessives. Real partners.
+              Specialists. Process obsessives. Real partners.
             </h2>
             <p className="mt-5 text-ink-500">
-              Every Acuentra account is staffed by trained medical billers,
-              coders, RCM analysts, and virtual
-              healthcare assistants. We invest in continuous education on payer
-              updates, ICD/CPT changes, and compliance — so you never have to.
+              Healthcare accounts are staffed by trained medical billers,
+              coders, RCM analysts and virtual healthcare assistants. Business
+              accounts are run by cross-trained finance and operations
+              executives, with process and quality coordination on every
+              engagement. Critical processes always have a documented backup,
+              and specialist legal, tax and accounting work goes to qualified
+              professionals.
             </p>
           </div>
         </div>
@@ -160,7 +166,7 @@ export default function AboutPage() {
 
       <CTA
         title="Want to see if we're the right fit?"
-        body="Book a 20-minute discovery call. No commitment — just a clear assessment of where your revenue cycle can do better."
+        body="Book a 20-minute discovery call. No commitment — just a clear assessment of where your operations can do better."
       />
     </>
   );

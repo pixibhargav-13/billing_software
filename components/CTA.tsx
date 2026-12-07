@@ -2,10 +2,10 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 export default function CTA({
-  title = "Ready to clean up your revenue cycle?",
-  body = "Talk to an Acuentra specialist and see what's possible in 30 days.",
+  title = "Ready to simplify your operations?",
+  body = "Talk to an Acuentra specialist about the process you'd like to fix or hand off.",
   primary = { href: "/contact", label: "Get a free assessment" },
-  secondary = { href: "/medical-biller", label: "Explore services" },
+  secondary = { href: "/#services", label: "Explore services" },
 }: {
   title?: string;
   body?: string;

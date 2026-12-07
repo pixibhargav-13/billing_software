@@ -1,35 +1,31 @@
 import Link from "next/link";
 import { Mail, MapPin } from "lucide-react";
 import Logo from "@/components/Logo";
+import { BUSINESS_SERVICES, HEALTHCARE_SERVICES } from "@/lib/services";
+
+const COMPANY_LINKS = [
+  { href: "/about", label: "About Us" },
+  { href: "/industries", label: "Industries We Serve" },
+  { href: "/our-process", label: "Our Process" },
+  { href: "/security", label: "Security & Confidentiality" },
+  { href: "/contact", label: "Contact" },
+];
 
 export default function Footer() {
   return (
     <footer className="mt-24 border-t border-slate-200 bg-white">
-      <div className="container-x grid gap-10 py-14 md:grid-cols-4">
-        <div className="md:col-span-1">
+      <div className="container-x grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-5">
+        <div>
           <Logo />
           <p className="mt-4 text-sm leading-6 text-ink-500">
-            Modern medical billing, revenue cycle management, and virtual
-            healthcare staffing — built to grow your practice.
+            Your outsourced business operations partner — healthcare revenue
+            cycle, business consulting, and finance, HR and back-office support.
           </p>
         </div>
 
-        <div>
-          <h4 className="font-display text-sm font-bold text-ink-900">Services</h4>
-          <ul className="mt-4 space-y-2 text-sm text-ink-500">
-            <li><Link href="/medical-biller" className="hover:text-brand-700">Medical Biller</Link></li>
-            <li><Link href="/revenue-cycle-management" className="hover:text-brand-700">Revenue Cycle Management</Link></li>
-            <li><Link href="/virtual-staffing" className="hover:text-brand-700">Virtual Healthcare Staffing</Link></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4 className="font-display text-sm font-bold text-ink-900">Company</h4>
-          <ul className="mt-4 space-y-2 text-sm text-ink-500">
-            <li><Link href="/about" className="hover:text-brand-700">About Us</Link></li>
-            <li><Link href="/contact" className="hover:text-brand-700">Contact</Link></li>
-          </ul>
-        </div>
+        <FooterColumn title="Healthcare" links={HEALTHCARE_SERVICES.map((s) => ({ href: s.href, label: s.title }))} />
+        <FooterColumn title="Business Services" links={BUSINESS_SERVICES.map((s) => ({ href: s.href, label: s.title }))} />
+        <FooterColumn title="Company" links={COMPANY_LINKS} />
 
         <div>
           <h4 className="font-display text-sm font-bold text-ink-900">Reach us</h4>
@@ -42,9 +38,27 @@ export default function Footer() {
       <div className="border-t border-slate-100">
         <div className="container-x flex flex-col items-center justify-between gap-2 py-5 text-xs text-ink-400 sm:flex-row">
           <p>© {new Date().getFullYear()} Acuentra. All rights reserved.</p>
-          <p>HIPAA-aligned · SOC 2 ready · Built for modern practices.</p>
+          <p>
+            HIPAA-aligned · Secure by design ·{" "}
+            <Link href="/security" className="hover:text-brand-700">Security & confidentiality</Link>
+          </p>
         </div>
       </div>
     </footer>
+  );
+}
+
+function FooterColumn({ title, links }: { title: string; links: { href: string; label: string }[] }) {
+  return (
+    <div>
+      <h4 className="font-display text-sm font-bold text-ink-900">{title}</h4>
+      <ul className="mt-4 space-y-2 text-sm text-ink-500">
+        {links.map((l) => (
+          <li key={l.href}>
+            <Link href={l.href} className="hover:text-brand-700">{l.label}</Link>
+          </li>
+        ))}
+      </ul>
+    </div>
   );
 }

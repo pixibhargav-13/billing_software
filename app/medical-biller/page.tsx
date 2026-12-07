@@ -55,7 +55,7 @@ export default function MedicalBillerPage() {
             </p>
             <ul className="mt-6 space-y-3 text-sm text-ink-700">
               {[
-                "98%+ first-pass clean claim rate",
+                "Working to a 98%+ first-pass clean claim rate target",
                 "Medicare, Medicaid & all major commercial payers",
                 "Same-day or next-day claim submission",
                 "Real-time claim status monitoring & alerts",

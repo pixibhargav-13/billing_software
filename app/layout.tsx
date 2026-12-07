@@ -9,9 +9,9 @@ import ComingSoon from "@/components/ComingSoon";
 const COMING_SOON = process.env.COMING_SOON !== "false";
 
 export const metadata: Metadata = {
-  title: "Acuentra — Medical Billing & Virtual Healthcare Staffing",
+  title: "Acuentra — Business Consulting, BPO & Healthcare Revenue Cycle",
   description:
-    "Acuentra delivers end-to-end medical billing, revenue cycle management, and virtual healthcare staffing for modern practices.",
+    "Acuentra is your outsourced business operations partner: medical billing and RCM for healthcare practices, plus business consulting and finance, HR and back-office outsourcing for SMEs.",
 };
 
 export default function RootLayout({
