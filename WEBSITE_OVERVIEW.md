@@ -90,7 +90,6 @@ The blueprint's minimum security baseline (unique accounts and MFA, least privil
 ## Shared elements
 
 - **Footer** — brand line, Healthcare, Business Services and Company columns (including Industries, Our Process, Security), plus contact details. Bottom line: "HIPAA-aligned · Secure by design · Security & confidentiality".
-- **Coming Soon mode** — every route shows a "Coming soon" screen until the `COMING_SOON=false` environment variable is set. The `acuentra-dev-live` entry in `.claude/launch.json` runs the dev server with the real site.
 
 ## Copy principles
 

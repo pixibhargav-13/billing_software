@@ -7,14 +7,6 @@
       "runtimeArgs": ["run", "dev"],
       "port": 3000,
       "autoPort": true
-    },
-    {
-      "name": "acuentra-dev-live",
-      "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
-      "env": { "COMING_SOON": "false" },
-      "port": 3001,
-      "autoPort": true
     }
   ]
 }

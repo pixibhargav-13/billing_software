@@ -2,11 +2,6 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import ComingSoon from "@/components/ComingSoon";
-
-// Coming Soon mode: every route shows the Coming Soon screen while this is on.
-// The real site code is untouched — set COMING_SOON=false (env var) to go live.
-const COMING_SOON = process.env.COMING_SOON !== "false";
 
 export const metadata: Metadata = {
   title: "Acuentra — Business Consulting, BPO & Healthcare Revenue Cycle",
@@ -34,15 +29,9 @@ export default function RootLayout({
         />
       </head>
       <body className="font-sans antialiased">
-        {COMING_SOON ? (
-          <ComingSoon />
-        ) : (
-          <>
-            <Navbar />
-            <main className="min-h-screen">{children}</main>
-            <Footer />
-          </>
-        )}
+        <Navbar />
+        <main className="min-h-screen">{children}</main>
+        <Footer />
       </body>
     </html>
   );
