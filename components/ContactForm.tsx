@@ -55,7 +55,7 @@ export default function ContactForm() {
           {services.map((s) => (
             <label
               key={s}
-              className="cursor-pointer rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm text-ink-700 transition hover:border-brand-400 has-[:checked]:border-brand-600 has-[:checked]:bg-brand-600 has-[:checked]:text-white"
+              className="cursor-pointer rounded-full border border-slate-200 bg-white px-3.5 py-2 text-sm text-ink-700 transition hover:border-brand-400 has-[:checked]:border-brand-600 has-[:checked]:bg-brand-600 has-[:checked]:text-white"
             >
               <input
                 type="radio"
@@ -79,7 +79,7 @@ export default function ContactForm() {
           name="message"
           required
           rows={5}
-          className="mt-2 w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-ink-900 outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
+          className="mt-2 w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-base text-ink-900 outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100 sm:text-sm"
           placeholder="Industry or specialty, team size, the processes you'd like help with, current tools…"
         />
       </div>
@@ -112,7 +112,7 @@ function Field({
         name={name}
         type={type}
         required={required}
-        className="mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-ink-900 outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100"
+        className="mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-base text-ink-900 outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100 sm:text-sm"
       />
     </div>
   );

@@ -47,7 +47,7 @@ export default function SecurityPage() {
       />
 
       <Section>
-        <div className="mb-10 max-w-2xl">
+        <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">Our security baseline</span>
           <h2 className="h-section mt-4">Controls in place on every account.</h2>
         </div>
@@ -66,7 +66,7 @@ export default function SecurityPage() {
       </Section>
 
       <Section className="bg-white">
-        <div className="grid gap-12 lg:grid-cols-2">
+        <div className="grid gap-8 sm:gap-12 lg:grid-cols-2">
           <div>
             <span className="eyebrow">Agreed in writing</span>
             <h2 className="h-section mt-4">The paperwork comes before the work.</h2>
@@ -91,7 +91,7 @@ export default function SecurityPage() {
       </Section>
 
       <Section>
-        <div className="grid gap-12 lg:grid-cols-2">
+        <div className="grid gap-8 sm:gap-12 lg:grid-cols-2">
           <div>
             <span className="eyebrow">Privacy & compliance</span>
             <h2 className="h-section mt-4">Built around the rules that apply to you.</h2>

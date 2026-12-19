@@ -41,7 +41,7 @@ export default function VirtualStaffingPage() {
       />
 
       <Section>
-        <div className="grid gap-12 lg:grid-cols-[1.05fr_1fr] lg:items-center">
+        <div className="grid gap-8 sm:gap-12 lg:grid-cols-[1.05fr_1fr] lg:items-center">
           <div>
             <span className="eyebrow">Why virtual staffing</span>
             <h2 className="h-section mt-4">
@@ -76,14 +76,14 @@ export default function VirtualStaffingPage() {
               alt="Virtual healthcare assistant"
               width={1100}
               height={800}
-              className="img-fade rounded-3xl border border-white object-cover shadow-card"
+              className="img-fade max-h-80 w-full rounded-3xl border border-white object-cover shadow-card sm:max-h-[28rem] lg:max-h-none"
             />
           </div>
         </div>
       </Section>
 
       <Section className="bg-white">
-        <div className="mb-10 max-w-2xl">
+        <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">Roles we provide</span>
           <h2 className="h-section mt-4">
             Pick a role. We deliver a trained professional.
@@ -102,7 +102,7 @@ export default function VirtualStaffingPage() {
       </Section>
 
       <Section>
-        <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
+        <div className="grid gap-8 sm:gap-12 lg:grid-cols-2 lg:items-center">
           <div className="relative">
             <div className="absolute -inset-4 -z-10 rounded-3xl bg-accent-500/10 blur-xl" />
             <Image
@@ -110,7 +110,7 @@ export default function VirtualStaffingPage() {
               alt="Onboarding"
               width={1100}
               height={800}
-              className="img-fade rounded-3xl border border-white object-cover shadow-card"
+              className="img-fade max-h-80 w-full rounded-3xl border border-white object-cover shadow-card sm:max-h-[28rem] lg:max-h-none"
             />
           </div>
           <div>
@@ -141,7 +141,7 @@ export default function VirtualStaffingPage() {
       </Section>
 
       <Section className="bg-white">
-        <div className="mb-10 max-w-2xl">
+        <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">Built-in safeguards</span>
           <h2 className="h-section mt-4">
             Reliable, compliant, scalable.

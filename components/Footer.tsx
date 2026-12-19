@@ -13,11 +13,11 @@ const COMPANY_LINKS = [
 
 export default function Footer() {
   return (
-    <footer className="mt-24 border-t border-slate-200 bg-white">
-      <div className="container-x grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-5">
-        <div>
+    <footer className="mt-16 border-t border-slate-200 bg-white sm:mt-24">
+      <div className="container-x grid grid-cols-2 gap-x-6 gap-y-9 py-10 sm:gap-10 sm:py-14 lg:grid-cols-5">
+        <div className="col-span-2 lg:col-span-1">
           <Logo />
-          <p className="mt-4 text-sm leading-6 text-ink-500">
+          <p className="mt-4 max-w-md text-sm leading-6 text-ink-500">
             Your outsourced business operations partner — healthcare revenue
             cycle, business consulting, and finance, HR and back-office support.
           </p>
@@ -30,13 +30,13 @@ export default function Footer() {
         <div>
           <h4 className="font-display text-sm font-bold text-ink-900">Reach us</h4>
           <ul className="mt-4 space-y-3 text-sm text-ink-500">
-            <li className="flex items-start gap-2"><Mail className="mt-0.5 h-4 w-4 text-brand-600" /> contact@acuentra.com</li>
-            <li className="flex items-start gap-2"><MapPin className="mt-0.5 h-4 w-4 text-brand-600" /> Remote-first · USA & India</li>
+            <li className="flex items-start gap-2"><Mail className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" /> <a href="mailto:contact@acuentra.com" className="break-all hover:text-brand-700">contact@acuentra.com</a></li>
+            <li className="flex items-start gap-2"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" /> Remote-first · USA & India</li>
           </ul>
         </div>
       </div>
       <div className="border-t border-slate-100">
-        <div className="container-x flex flex-col items-center justify-between gap-2 py-5 text-xs text-ink-400 sm:flex-row">
+        <div className="container-x flex flex-col items-center justify-between gap-2 py-5 text-center text-xs sm:text-left text-ink-400 sm:flex-row">
           <p>© {new Date().getFullYear()} Acuentra. All rights reserved.</p>
           <p>
             HIPAA-aligned · Secure by design ·{" "}
@@ -52,7 +52,7 @@ function FooterColumn({ title, links }: { title: string; links: { href: string; 
   return (
     <div>
       <h4 className="font-display text-sm font-bold text-ink-900">{title}</h4>
-      <ul className="mt-4 space-y-2 text-sm text-ink-500">
+      <ul className="mt-4 space-y-3 text-sm text-ink-500 sm:space-y-2">
         {links.map((l) => (
           <li key={l.href}>
             <Link href={l.href} className="hover:text-brand-700">{l.label}</Link>

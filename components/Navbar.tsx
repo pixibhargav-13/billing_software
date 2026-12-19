@@ -32,13 +32,41 @@ export default function Navbar() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
+  // Which service group is expanded inside the mobile menu.
+  const [mobileGroup, setMobileGroup] = useState<string | null>(null);
   const navRef = useRef<HTMLElement>(null);
 
   // Close everything on navigation.
   useEffect(() => {
     setMobileOpen(false);
     setOpenMenu(null);
+    setMobileGroup(null);
   }, [pathname]);
+
+  // While the mobile menu is open: lock page scroll, close on Escape, and
+  // close if the viewport grows past the mobile breakpoint.
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    function onKey(e: KeyboardEvent) {
+      if (e.key === "Escape") setMobileOpen(false);
+    }
+    const mq = window.matchMedia("(min-width: 1280px)");
+    function onChange() {
+      if (mq.matches) setMobileOpen(false);
+    }
+    document.addEventListener("keydown", onKey);
+    mq.addEventListener("change", onChange);
+    return () => {
+      document.body.style.overflow = prev;
+      document.removeEventListener("keydown", onKey);
+      mq.removeEventListener("change", onChange);
+    };
+  }, [mobileOpen]);
+
+  const isActive = (href: string) =>
+    href === "/" ? pathname === "/" : pathname.startsWith(href);
 
   // Close an open dropdown on outside click or Escape.
   useEffect(() => {
@@ -124,45 +152,83 @@ export default function Navbar() {
         </div>
 
         <button
-          aria-label="Toggle menu"
+          type="button"
+          aria-label={mobileOpen ? "Close menu" : "Open menu"}
           aria-expanded={mobileOpen}
+          aria-controls="mobile-menu"
           onClick={() => setMobileOpen((v) => !v)}
-          className="rounded-lg p-2 text-ink-700 xl:hidden"
+          className="-mr-2 grid h-11 w-11 place-items-center rounded-lg text-ink-700 transition active:bg-brand-50 xl:hidden"
         >
           {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
         </button>
       </div>
 
       {mobileOpen && (
-        <div className="max-h-[calc(100vh-4rem)] overflow-y-auto border-t border-slate-200/70 bg-white xl:hidden">
-          <div className="container-x flex flex-col gap-1 py-3">
+        <div
+          id="mobile-menu"
+          className="absolute inset-x-0 top-full h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-t border-slate-200/70 bg-white xl:hidden"
+        >
+          <div className="container-x flex flex-col gap-1 pb-8 pt-3">
             {NAV.map((item) =>
               item.kind === "link" ? (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="rounded-lg px-3 py-2 text-sm font-medium text-ink-700 hover:bg-brand-50 hover:text-brand-700"
+                  aria-current={isActive(item.href) ? "page" : undefined}
+                  className={`rounded-xl px-3 py-3 text-base font-medium transition active:bg-brand-50 ${
+                    isActive(item.href)
+                      ? "bg-brand-50 text-brand-700"
+                      : "text-ink-800"
+                  }`}
                 >
                   {item.label}
                 </Link>
               ) : (
-                <div key={item.id} className="py-1">
-                  <p className="px-3 pb-1 pt-2 text-xs font-semibold uppercase tracking-wider text-brand-700">
+                <div key={item.id}>
+                  <button
+                    type="button"
+                    aria-expanded={mobileGroup === item.id}
+                    onClick={() =>
+                      setMobileGroup((g) => (g === item.id ? null : item.id))
+                    }
+                    className={`flex w-full items-center justify-between rounded-xl px-3 py-3 text-left text-base font-medium transition active:bg-brand-50 ${
+                      item.items.some((s) => isActive(s.href))
+                        ? "text-brand-700"
+                        : "text-ink-800"
+                    }`}
+                  >
                     {item.label}
-                  </p>
-                  {item.items.map(({ href, title }) => (
-                    <Link
-                      key={href}
-                      href={href}
-                      className="block rounded-lg px-3 py-2 pl-6 text-sm font-medium text-ink-700 hover:bg-brand-50 hover:text-brand-700"
-                    >
-                      {title}
-                    </Link>
-                  ))}
+                    <ChevronDown
+                      className={`h-5 w-5 shrink-0 text-ink-400 transition ${
+                        mobileGroup === item.id ? "rotate-180" : ""
+                      }`}
+                    />
+                  </button>
+                  {mobileGroup === item.id && (
+                    <div className="mb-2 ml-3 border-l border-brand-100 pl-2">
+                      {item.items.map(({ href, title, icon: Icon }) => (
+                        <Link
+                          key={href}
+                          href={href}
+                          aria-current={isActive(href) ? "page" : undefined}
+                          className={`flex items-center gap-3 rounded-xl px-3 py-2.5 text-[0.9375rem] font-medium transition active:bg-brand-50 ${
+                            isActive(href)
+                              ? "bg-brand-50 text-brand-700"
+                              : "text-ink-700"
+                          }`}
+                        >
+                          <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-brand-50 text-brand-700 ring-1 ring-brand-100">
+                            <Icon className="h-4 w-4" />
+                          </span>
+                          {title}
+                        </Link>
+                      ))}
+                    </div>
+                  )}
                 </div>
               )
             )}
-            <Link href="/contact" className="btn-primary mt-2 w-full">
+            <Link href="/contact" className="btn-primary mt-4 w-full">
               Get a Quote
             </Link>
           </div>

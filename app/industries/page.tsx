@@ -106,18 +106,18 @@ export default function IndustriesPage() {
       />
 
       <Section>
-        <div className="mb-10 max-w-2xl">
+        <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">Who we help</span>
           <h2 className="h-section mt-4">Industries we support.</h2>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
           {INDUSTRIES.map(({ icon: Icon, title, body, services, href }) => (
             <Link
               key={title}
               href={href}
               className="card group flex flex-col transition hover:-translate-y-0.5 hover:shadow-soft"
             >
-              <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100 transition group-hover:bg-brand-600 group-hover:text-white">
+              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100 transition group-hover:bg-brand-600 group-hover:text-white">
                 <Icon className="h-5 w-5" />
               </span>
               <h3 className="mt-5 font-display text-lg font-bold text-ink-900">{title}</h3>
@@ -134,7 +134,7 @@ export default function IndustriesPage() {
       </Section>
 
       <Section className="bg-white">
-        <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
+        <div className="grid gap-8 sm:gap-12 lg:grid-cols-2 lg:items-center">
           <div>
             <span className="eyebrow">A good fit</span>
             <h2 className="h-section mt-4">Who we work best with.</h2>
@@ -161,7 +161,7 @@ export default function IndustriesPage() {
       </Section>
 
       <Section>
-        <div className="flex flex-col items-start gap-4 rounded-2xl border border-brand-100 bg-brand-50/60 p-8 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col items-stretch gap-5 rounded-2xl border border-brand-100 bg-brand-50/60 p-6 sm:flex-row sm:p-8 sm:items-center sm:justify-between">
           <div className="flex items-start gap-4">
             <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white text-brand-700 ring-1 ring-brand-100">
               <Building2 className="h-5 w-5" />
@@ -175,7 +175,7 @@ export default function IndustriesPage() {
               </p>
             </div>
           </div>
-          <Link href="/contact" className="btn-primary shrink-0">
+          <Link href="/contact" className="btn-primary w-full shrink-0 sm:w-auto">
             Talk to us <ArrowRight className="h-4 w-4" />
           </Link>
         </div>

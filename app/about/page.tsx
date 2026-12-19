@@ -39,7 +39,7 @@ export default function AboutPage() {
       />
 
       <Section>
-        <div className="grid gap-12 lg:grid-cols-2">
+        <div className="grid gap-8 sm:gap-12 lg:grid-cols-2">
           <div>
             <span className="eyebrow">Our story</span>
             <h2 className="h-section mt-4">
@@ -70,19 +70,19 @@ export default function AboutPage() {
               alt="Team at work"
               width={1100}
               height={800}
-              className="img-fade rounded-3xl border border-white object-cover shadow-card"
+              className="img-fade max-h-80 w-full rounded-3xl border border-white object-cover shadow-card sm:max-h-[28rem] lg:max-h-none"
             />
           </div>
         </div>
       </Section>
 
       <Section className="bg-white">
-        <div className="grid gap-10 lg:grid-cols-3">
+        <div className="grid gap-4 sm:gap-6 md:grid-cols-3 lg:gap-10">
           <div className="card">
-            <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
+            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
               <Compass className="h-5 w-5" />
             </span>
-            <h3 className="mt-5 font-display text-xl font-bold text-ink-900">
+            <h3 className="mt-4 font-display text-lg font-bold text-ink-900 sm:mt-5 sm:text-xl">
               Our mission
             </h3>
             <p className="mt-2 text-sm leading-6 text-ink-500">
@@ -91,10 +91,10 @@ export default function AboutPage() {
             </p>
           </div>
           <div className="card">
-            <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
+            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
               <Sparkles className="h-5 w-5" />
             </span>
-            <h3 className="mt-5 font-display text-xl font-bold text-ink-900">
+            <h3 className="mt-4 font-display text-lg font-bold text-ink-900 sm:mt-5 sm:text-xl">
               Our vision
             </h3>
             <p className="mt-2 text-sm leading-6 text-ink-500">
@@ -103,10 +103,10 @@ export default function AboutPage() {
             </p>
           </div>
           <div className="card">
-            <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
+            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
               <Heart className="h-5 w-5" />
             </span>
-            <h3 className="mt-5 font-display text-xl font-bold text-ink-900">
+            <h3 className="mt-4 font-display text-lg font-bold text-ink-900 sm:mt-5 sm:text-xl">
               Our promise
             </h3>
             <p className="mt-2 text-sm leading-6 text-ink-500">
@@ -118,7 +118,7 @@ export default function AboutPage() {
       </Section>
 
       <Section>
-        <div className="mb-10 max-w-2xl">
+        <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">Our values</span>
           <h2 className="h-section mt-4">What we hold ourselves to.</h2>
         </div>
@@ -135,7 +135,7 @@ export default function AboutPage() {
       </Section>
 
       <Section className="bg-white">
-        <div className="grid gap-10 lg:grid-cols-[1fr_1.2fr] lg:items-center">
+        <div className="grid gap-8 sm:gap-10 lg:grid-cols-[1fr_1.2fr] lg:items-center">
           <div className="relative">
             <div className="absolute -inset-4 -z-10 rounded-3xl bg-accent-500/10 blur-xl" />
             <Image
@@ -143,7 +143,7 @@ export default function AboutPage() {
               alt="Certified specialists"
               width={1100}
               height={900}
-              className="img-fade rounded-3xl border border-white object-cover shadow-card"
+              className="img-fade max-h-80 w-full rounded-3xl border border-white object-cover shadow-card sm:max-h-[28rem] lg:max-h-none"
             />
           </div>
           <div>

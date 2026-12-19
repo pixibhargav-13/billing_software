@@ -41,7 +41,7 @@ export default function MedicalBillerPage() {
       />
 
       <Section>
-        <div className="grid gap-12 lg:grid-cols-[1.05fr_1fr] lg:items-center">
+        <div className="grid gap-8 sm:gap-12 lg:grid-cols-[1.05fr_1fr] lg:items-center">
           <div>
             <span className="eyebrow">Service overview</span>
             <h2 className="h-section mt-4">
@@ -76,14 +76,14 @@ export default function MedicalBillerPage() {
               alt="Medical billing dashboard"
               width={1100}
               height={800}
-              className="img-fade rounded-3xl border border-white object-cover shadow-card"
+              className="img-fade max-h-80 w-full rounded-3xl border border-white object-cover shadow-card sm:max-h-[28rem] lg:max-h-none"
             />
           </div>
         </div>
       </Section>
 
       <Section className="bg-white">
-        <div className="mb-10 max-w-2xl">
+        <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">What you get</span>
           <h2 className="h-section mt-4">
             A fully-managed billing operation.
@@ -102,13 +102,13 @@ export default function MedicalBillerPage() {
       </Section>
 
       <Section>
-        <div className="mb-10 max-w-2xl">
+        <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">Our process</span>
           <h2 className="h-section mt-4">
             How a typical claim moves through Acuentra.
           </h2>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
           {[
             { n: "01", icon: FileCheck2, t: "Capture", b: "Charges are captured from your EHR or superbill within 24 hours of the encounter." },
             { n: "02", icon: ListChecks, t: "Scrub", b: "Codes, modifiers, and payer rules are validated by our scrubbing engine and reviewer." },
@@ -117,7 +117,7 @@ export default function MedicalBillerPage() {
           ].map(({ n, icon: Icon, t, b }) => (
             <div key={n} className="card">
               <div className="flex items-center justify-between">
-                <span className="grid h-10 w-10 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
                   <Icon className="h-5 w-5" />
                 </span>
                 <span className="font-display text-2xl font-extrabold text-brand-100">
@@ -134,7 +134,7 @@ export default function MedicalBillerPage() {
       </Section>
 
       <Section className="bg-white">
-        <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
+        <div className="grid gap-8 sm:gap-12 lg:grid-cols-2 lg:items-center">
           <div className="relative">
             <div className="absolute -inset-4 -z-10 rounded-3xl bg-accent-500/10 blur-xl" />
             <Image
@@ -142,7 +142,7 @@ export default function MedicalBillerPage() {
               alt="Compliance"
               width={1100}
               height={800}
-              className="img-fade rounded-3xl border border-white object-cover shadow-card"
+              className="img-fade max-h-80 w-full rounded-3xl border border-white object-cover shadow-card sm:max-h-[28rem] lg:max-h-none"
             />
           </div>
           <div>

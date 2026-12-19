@@ -42,7 +42,7 @@ export default function RCMPage() {
       />
 
       <Section>
-        <div className="grid gap-12 lg:grid-cols-[1.05fr_1fr] lg:items-center">
+        <div className="grid gap-8 sm:gap-12 lg:grid-cols-[1.05fr_1fr] lg:items-center">
           <div>
             <span className="eyebrow">Why outsource RCM</span>
             <h2 className="h-section mt-4">
@@ -77,20 +77,20 @@ export default function RCMPage() {
               alt="RCM analytics"
               width={1100}
               height={800}
-              className="img-fade rounded-3xl border border-white object-cover shadow-card"
+              className="img-fade max-h-80 w-full rounded-3xl border border-white object-cover shadow-card sm:max-h-[28rem] lg:max-h-none"
             />
           </div>
         </div>
       </Section>
 
       <Section className="bg-white">
-        <div className="mb-10 max-w-2xl">
+        <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">The RCM lifecycle</span>
           <h2 className="h-section mt-4">
             Seven steps. One accountable team.
           </h2>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-x-5 gap-y-7 pt-3 sm:grid-cols-2 lg:grid-cols-4">
           {[
             { icon: UserCheck, t: "Pre-registration", b: "Patient demographics captured and verified before the visit." },
             { icon: ShieldCheck, t: "Eligibility & benefits", b: "Real-time coverage, co-pay, deductible and network status checks." },
@@ -105,7 +105,7 @@ export default function RCMPage() {
               <span className="absolute -top-3 left-5 grid h-7 w-7 place-items-center rounded-full bg-brand-600 font-display text-xs font-bold text-white shadow-soft">
                 {String(i + 1).padStart(2, "0")}
               </span>
-              <span className="grid h-10 w-10 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
+              <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
                 <Icon className="h-5 w-5" />
               </span>
               <h3 className="mt-4 font-display text-base font-bold text-ink-900">
@@ -118,7 +118,7 @@ export default function RCMPage() {
       </Section>
 
       <Section>
-        <div className="mb-10 max-w-2xl">
+        <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">Targets we work toward</span>
           <h2 className="h-section mt-4">
             The numbers we hold ourselves to.
@@ -128,7 +128,7 @@ export default function RCMPage() {
             current performance, and tracked in every monthly review.
           </p>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
           {[
             { n: "+25–30%", l: "Collections lift target (90 days)" },
             { n: "<5%", l: "Denial rate target" },
@@ -136,17 +136,17 @@ export default function RCMPage() {
             { n: "98%+", l: "Clean claim rate target" },
           ].map(({ n, l }) => (
             <div key={l} className="card text-center">
-              <div className="font-display text-3xl font-extrabold text-brand-700">
+              <div className="font-display text-2xl font-extrabold text-brand-700 sm:text-3xl">
                 {n}
               </div>
-              <div className="mt-2 text-sm font-medium text-ink-500">{l}</div>
+              <div className="mt-2 text-xs font-medium leading-5 text-ink-500 sm:text-sm">{l}</div>
             </div>
           ))}
         </div>
       </Section>
 
       <Section className="bg-white">
-        <div className="mb-10 max-w-2xl">
+        <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">What&apos;s included</span>
           <h2 className="h-section mt-4">
             Every lever, under one accountable partner.

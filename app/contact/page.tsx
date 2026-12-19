@@ -26,13 +26,13 @@ export default function ContactPage() {
       />
 
       <Section>
-        <div className="grid gap-10 lg:grid-cols-[1.1fr_1fr]">
+        <div className="grid gap-8 sm:gap-10 lg:grid-cols-[1.1fr_1fr]">
           <ContactForm />
 
           <div className="space-y-5">
             <div className="card">
               <div className="flex items-start gap-4">
-                <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
                   <Mail className="h-5 w-5" />
                 </span>
                 <div>
@@ -47,7 +47,7 @@ export default function ContactPage() {
 
             <div className="card">
               <div className="flex items-start gap-4">
-                <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
                   <MapPin className="h-5 w-5" />
                 </span>
                 <div>
@@ -61,7 +61,7 @@ export default function ContactPage() {
 
             <div className="card">
               <div className="flex items-start gap-4">
-                <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
                   <Clock className="h-5 w-5" />
                 </span>
                 <div>

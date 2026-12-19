@@ -82,9 +82,9 @@ export default function ServicePage({
         title={title}
         subtitle={subtitle}
         aside={
-          <div className="card p-8 shadow-soft">
+          <div className="card p-6 shadow-soft sm:p-8">
             <div className="flex items-center gap-3">
-              <span className="grid h-12 w-12 place-items-center rounded-xl bg-brand-600 text-white shadow-soft">
+              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-brand-600 text-white shadow-soft">
                 <Icon className="h-6 w-6" />
               </span>
               <div>
@@ -112,7 +112,7 @@ export default function ServicePage({
       />
 
       <Section>
-        <div className="grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:items-start">
+        <div className="grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-12 lg:items-start">
           <div>
             <span className="eyebrow">Service overview</span>
             <h2 className="h-section mt-4">{overview.heading}</h2>
@@ -128,7 +128,7 @@ export default function ServicePage({
           </div>
 
           <div className="space-y-5">
-            <div className="rounded-2xl border border-brand-100 bg-brand-50/60 p-6">
+            <div className="rounded-2xl border border-brand-100 bg-brand-50/60 p-5 sm:p-6">
               <h3 className="font-display text-base font-bold text-ink-900">
                 Ways to engage
               </h3>
@@ -157,7 +157,7 @@ export default function ServicePage({
             )}
 
             {note && (
-              <div className="flex items-start gap-3 rounded-2xl border border-accent-500/30 bg-accent-500/5 p-6">
+              <div className="flex items-start gap-3 rounded-2xl border border-accent-500/30 bg-accent-500/5 p-5 sm:p-6">
                 <Info className="mt-0.5 h-5 w-5 shrink-0 text-accent-600" />
                 <p className="text-sm leading-6 text-ink-700">{note}</p>
               </div>
@@ -167,7 +167,7 @@ export default function ServicePage({
       </Section>
 
       <Section className="bg-white">
-        <div className="mb-10 max-w-2xl">
+        <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">What we handle</span>
           <h2 className="h-section mt-4">Clearly scoped, fully documented.</h2>
         </div>
@@ -175,7 +175,7 @@ export default function ServicePage({
       </Section>
 
       <Section>
-        <div className="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div className="mb-8 flex flex-col sm:mb-10 gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div className="max-w-2xl">
             <span className="eyebrow">How we deliver</span>
             <h2 className="h-section mt-4">The same disciplined process, every engagement.</h2>
@@ -187,7 +187,7 @@ export default function ServicePage({
             See our full process <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
           {DELIVERY_STEPS.map(({ icon: StepIcon, t, b }, i) => (
             <div key={t} className="card">
               <div className="flex items-center justify-between">

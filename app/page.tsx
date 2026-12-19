@@ -62,23 +62,23 @@ export default function HomePage() {
       <section className="relative overflow-hidden">
         <div className="hero-aura absolute inset-0" />
         <div className="dot-bg absolute inset-0 opacity-50" />
-        <div className="container-x relative grid items-center gap-12 py-16 sm:py-20 lg:grid-cols-[1.05fr_1fr] lg:py-24">
+        <div className="container-x relative grid items-center gap-10 py-10 sm:gap-12 sm:py-20 lg:grid-cols-[1.05fr_1fr] lg:py-24">
           <div>
             <span className="eyebrow">
               <Sparkles className="h-3.5 w-3.5" /> Your outsourced business operations partner
             </span>
-            <h1 className="h-display mt-5">
+            <h1 className="h-display mt-4 sm:mt-5">
               Simplify, streamline and{" "}
               <span className="text-brand-600">scale</span> your operations.
             </h1>
-            <p className="mt-5 max-w-xl text-lg leading-7 text-ink-500">
+            <p className="mt-4 max-w-xl text-base leading-7 text-ink-500 sm:mt-5 sm:text-lg">
               Acuentra combines consulting with dependable outsourced
               operations. We run medical billing and revenue cycle management
               for healthcare practices, and consulting, finance, HR and
               back-office support for growing businesses — documented, secure
               and measured.
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-3">
+            <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center">
               <Link href="/contact" className="btn-primary">
                 Get a free assessment <ArrowRight className="h-4 w-4" />
               </Link>
@@ -87,24 +87,24 @@ export default function HomePage() {
               </Link>
             </div>
 
-            <div className="mt-10 grid max-w-lg grid-cols-3 gap-4 text-sm">
+            <div className="mt-8 grid max-w-lg grid-cols-3 gap-2 text-sm min-[360px]:gap-2.5 sm:mt-10 sm:gap-4">
               {[
                 ["1 day", "Response to every enquiry"],
                 ["SOP-led", "Documented delivery"],
                 ["Monthly", "Performance reviews"],
               ].map(([num, label]) => (
-                <div key={label} className="rounded-2xl border border-slate-200 bg-white p-4 shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-soft">
-                  <div className="font-display text-2xl font-extrabold text-brand-700">
+                <div key={label} className="rounded-2xl border border-slate-200 bg-white p-2.5 shadow-card transition-all min-[360px]:p-3 sm:p-4 duration-300 hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-soft">
+                  <div className="font-display text-base font-extrabold leading-tight text-brand-700 min-[360px]:text-lg sm:text-2xl">
                     {num}
                   </div>
-                  <div className="mt-1 text-xs font-medium text-ink-500">{label}</div>
+                  <div className="mt-1 hyphens-auto text-[0.625rem] font-medium leading-4 text-ink-500 min-[360px]:text-[0.6875rem] sm:text-xs">{label}</div>
                 </div>
               ))}
             </div>
           </div>
 
           <div className="relative">
-            <div className="absolute -inset-6 -z-10 rounded-3xl bg-brand-100/70 blur-2xl" />
+            <div className="absolute -inset-3 -z-10 sm:-inset-6 rounded-3xl bg-brand-100/70 blur-2xl" />
             <div className="media-frame">
               <HeroSlideshow slides={HERO_SLIDES} />
             </div>
@@ -113,7 +113,7 @@ export default function HomePage() {
       </section>
 
       {/* TRUST BAR — scrolling ticker */}
-      <div className="border-y border-slate-200 bg-white py-6">
+      <div className="border-y border-slate-200 bg-white py-5 sm:py-6">
         <div className="container-x">
           <span className="mb-4 block text-center text-sm font-semibold text-ink-700 sm:text-left">
             Industries & specialties we support
@@ -137,7 +137,7 @@ export default function HomePage() {
 
       {/* SERVICES */}
       <Section id="services">
-        <Reveal className="mb-10 max-w-2xl">
+        <Reveal className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">What we do</span>
           <h2 className="h-section mt-4">
             Two divisions. One team that integrates with yours.
@@ -152,7 +152,7 @@ export default function HomePage() {
         <h3 className="mb-5 font-display text-lg font-bold text-ink-900">
           Healthcare operations
         </h3>
-        <div className="grid gap-6 lg:grid-cols-3">
+        <div className="grid gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
           {HEALTHCARE_SERVICES.map((s) => ({
             ...s,
             body: s.short,
@@ -163,7 +163,7 @@ export default function HomePage() {
               href={s.href}
               className="card group block h-full overflow-hidden p-0 transition hover:-translate-y-0.5 hover:shadow-soft"
             >
-              <div className="img-fade relative h-44 overflow-hidden">
+              <div className="img-fade relative h-40 overflow-hidden sm:h-44">
                 <Image
                   src={s.img}
                   alt=""
@@ -176,8 +176,8 @@ export default function HomePage() {
                   <s.icon className="h-5 w-5" />
                 </div>
               </div>
-              <div className="p-6">
-                <h3 className="font-display text-xl font-bold text-ink-900">
+              <div className="p-5 sm:p-6">
+                <h3 className="font-display text-lg sm:text-xl font-bold text-ink-900">
                   {s.title}
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-ink-500">{s.body}</p>
@@ -190,10 +190,10 @@ export default function HomePage() {
           ))}
         </div>
 
-        <h3 className="mb-5 mt-14 font-display text-lg font-bold text-ink-900">
+        <h3 className="mb-5 mt-12 font-display sm:mt-14 text-lg font-bold text-ink-900">
           Business consulting & outsourcing
         </h3>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 xl:grid-cols-5">
           {BUSINESS_SERVICES.map((s, i) => (
             <Reveal key={s.href} delay={i * 80} className="h-full">
               <Link
@@ -203,7 +203,7 @@ export default function HomePage() {
                 <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100 transition group-hover:bg-brand-600 group-hover:text-white">
                   <s.icon className="h-5 w-5" />
                 </span>
-                <h4 className="mt-5 font-display text-base font-bold text-ink-900">
+                <h4 className="mt-4 font-display text-base font-bold text-ink-900 sm:mt-5">
                   {s.title}
                 </h4>
                 <p className="mt-2 text-sm leading-6 text-ink-500">{s.short}</p>
@@ -218,7 +218,7 @@ export default function HomePage() {
 
       {/* WHY ACUENTRA */}
       <Section className="bg-white">
-        <div className="grid gap-12 lg:grid-cols-2">
+        <div className="grid gap-8 sm:gap-12 lg:grid-cols-2">
           <Reveal className="relative">
             <div className="absolute -inset-4 -z-10 rounded-3xl bg-brand-50 blur-xl" />
             <Image
@@ -226,7 +226,7 @@ export default function HomePage() {
               alt="Clinician reviewing revenue cycle dashboards across multiple screens"
               width={1100}
               height={900}
-              className="img-fade rounded-3xl border border-white object-cover shadow-card"
+              className="img-fade max-h-80 w-full rounded-3xl border border-white object-cover shadow-card sm:max-h-[28rem] lg:max-h-none"
             />
           </Reveal>
           <Reveal delay={120}>
@@ -268,7 +268,7 @@ export default function HomePage() {
                     "Your PM/EHR, Xero or QuickBooks, HubSpot or Zoho — we work where you already work.",
                 },
               ].map((it) => (
-                <li key={it.title} className="flex gap-4">
+                <li key={it.title} className="flex gap-3.5 sm:gap-4">
                   <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
                     <it.icon className="h-5 w-5" />
                   </span>
@@ -289,7 +289,7 @@ export default function HomePage() {
 
       {/* PROCESS */}
       <Section>
-        <Reveal className="mb-10 max-w-2xl">
+        <Reveal className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">How we work</span>
           <h2 className="h-section mt-4">
             A clear on-ramp, documented at every step.

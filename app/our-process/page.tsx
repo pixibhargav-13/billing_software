@@ -69,15 +69,15 @@ export default function OurProcessPage() {
       />
 
       <Section>
-        <div className="mb-10 max-w-2xl">
+        <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">The engagement lifecycle</span>
           <h2 className="h-section mt-4">Eight steps from first call to steady state.</h2>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
           {LIFECYCLE.map(({ icon: Icon, t, b }, i) => (
             <div key={t} className="card">
               <div className="flex items-center justify-between">
-                <span className="grid h-10 w-10 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
                   <Icon className="h-5 w-5" />
                 </span>
                 <span className="font-display text-2xl font-extrabold text-brand-100">
@@ -92,7 +92,7 @@ export default function OurProcessPage() {
       </Section>
 
       <Section className="bg-white">
-        <div className="grid gap-12 lg:grid-cols-2">
+        <div className="grid gap-8 sm:gap-12 lg:grid-cols-2">
           <div>
             <span className="eyebrow">What you receive</span>
             <h2 className="h-section mt-4">Standard deliverables on every engagement.</h2>
@@ -114,7 +114,7 @@ export default function OurProcessPage() {
       </Section>
 
       <Section>
-        <div className="mb-10 max-w-2xl">
+        <div className="mb-8 max-w-2xl sm:mb-10">
           <span className="eyebrow">Ways to engage</span>
           <h2 className="h-section mt-4">Pricing that matches the work.</h2>
           <p className="mt-4 text-ink-500">
@@ -123,10 +123,10 @@ export default function OurProcessPage() {
             exclusions, your responsibilities and the rate for additional work.
           </p>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
           {MODELS.map(({ icon: Icon, t, b }) => (
             <div key={t} className="card">
-              <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
+              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
                 <Icon className="h-5 w-5" />
               </span>
               <h3 className="mt-5 font-display text-base font-bold text-ink-900">{t}</h3>
